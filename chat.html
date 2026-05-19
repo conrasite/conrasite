@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Czat | conrasite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Nawigacja główna">
+            <a class="brand" href="index.html" aria-label="conrasite">
+                <span class="brand-mark">C</span>
+                <span>conrasite</span>
+            </a>
+            <div class="nav-links">
+                <a href="cytaty.html">Cytaty</a>
+                <a href="uwagi.html">Uwagi</a>
+                <a href="ranking.html">Ranking</a>
+                <a href="chat.html">Czat</a>
+                <a href="logowanie.html">Logowanie</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="section" id="chat">
+            <div class="section-heading">
+                <div>
+                    <h1>Czat</h1>
+                    <p>Rozmowy dla zalogowanych użytkowników. Widoczne jest 60 ostatnich wiadomości.</p>
+                </div>
+                <span class="pill" id="chatInfo">Tylko zalogowani mogą pisać</span>
+            </div>
+
+            <div class="chat-layout">
+                <div class="chat-window" id="chatWindow" aria-live="polite"></div>
+
+                <form class="chat-form" id="chatForm">
+                    <textarea id="chatText" name="chatText" placeholder="Napisz wiadomość..." required></textarea>
+                    <div class="chat-form-actions">
+                        <button class="btn primary" type="submit">Wyślij</button>
+                        <p class="status" id="chatLoginHint"></p>
+                    </div>
+                    <p class="status" id="chatStatus" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

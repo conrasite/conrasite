@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking | conrasite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Nawigacja główna">
+            <a class="brand" href="index.html" aria-label="conrasite">
+                <span class="brand-mark">C</span>
+                <span>conrasite</span>
+            </a>
+            <div class="nav-links">
+                <a href="cytaty.html">Cytaty</a>
+                <a href="uwagi.html">Uwagi</a>
+                <a href="ranking.html">Ranking</a>
+                <a href="chat.html">Czat</a>
+                <a href="logowanie.html">Logowanie</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="section" id="ranking">
+            <div class="section-heading">
+                <div>
+                    <h1>Ranking</h1>
+                    <p>Punkty użytkowników. Każdy nowy cytat dodaje zalogowanemu autorowi 5 punktów, każda nowa wiadomość na czacie dodaje 2 punkty.</p>
+                </div>
+            </div>
+            <div class="ranking-list" id="rankingList"></div>
+            <p class="status" id="rankingStatus" role="status"></p>
+        </section>
+    </main>
+</body>
+</html>

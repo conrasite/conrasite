@@ -1,0 +1,17 @@
+{
+  "name": "conrasite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler pages dev . --port 8787",
+    "build": "echo \"Static site\""
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "scrypt-js": "^3.0.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

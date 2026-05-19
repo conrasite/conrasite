@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cytaty | conrasite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Nawigacja główna">
+            <a class="brand" href="index.html" aria-label="conrasite">
+                <span class="brand-mark">C</span>
+                <span>conrasite</span>
+            </a>
+            <div class="nav-links">
+                <a href="cytaty.html">Cytaty</a>
+                <a href="uwagi.html">Uwagi</a>
+                <a href="ranking.html">Ranking</a>
+                <a href="chat.html">Czat</a>
+                <a href="logowanie.html">Logowanie</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="section" id="cytaty">
+            <div class="section-heading">
+                <div>
+                    <h1>Cytaty nauczycieli</h1>
+
+                </div>
+                <span class="pill" id="quoteCounter">0 cytatów</span>
+            </div>
+            <div class="quote-layout">
+                <form class="form-panel" id="quoteForm">
+                    <label for="quoteText">Treść cytatu</label>
+                    <textarea id="quoteText" name="quoteText" placeholder="Wpisz cytat..." required></textarea>
+
+                    <label for="quoteAuthor">Podpis</label>
+                    <input id="quoteAuthor" name="quoteAuthor" maxlength="100" placeholder="np. E. Szepietowski" required>
+
+                    <button class="btn primary" type="submit">Opublikuj cytat</button>
+                    <p class="status" id="quoteStatus" role="status"></p>
+                </form>
+                <div class="feed-panel" id="quoteFeed" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

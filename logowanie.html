@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logowanie | conrasite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Nawigacja główna">
+            <a class="brand" href="index.html" aria-label="conrasite">
+                <span class="brand-mark">C</span>
+                <span>conrasite</span>
+            </a>
+            <div class="nav-links">
+                <a href="cytaty.html">Cytaty</a>
+                <a href="uwagi.html">Uwagi</a>
+                <a href="ranking.html">Ranking</a>
+                <a href="chat.html">Czat</a>
+                <a href="logowanie.html">Logowanie</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="section" id="logowanie">
+            <div class="section-heading">
+                <div>
+                    <h1>Logowanie</h1>
+                    <p></p>
+                </div>
+                <span class="pill" id="loginState">Nie zalogowano</span>
+            </div>
+            <div class="login-layout">
+                <form class="login-panel" id="loginForm">
+                    <label for="loginName">Nazwa użytkownika</label>
+                    <input id="loginName" name="loginName" maxlength="24" placeholder="np. anon" required>
+
+                    <label for="loginPassword">Hasło</label>
+                    <div class="password-field">
+                        <input id="loginPassword" name="loginPassword" type="password" minlength="4" maxlength="72" placeholder="min. 4 znaki" required>
+                        <button class="password-toggle" id="passwordToggle" type="button" aria-label="Pokaż hasło">👁</button>
+                    </div>
+
+                    <div class="button-group">
+                        <button class="btn primary" id="loginButton" type="button">Zaloguj</button>
+                        <button class="btn" id="signupButton" type="button">Utwórz konto</button>
+                    </div>
+                    <button class="btn" id="logoutButton" type="button">Wyloguj</button>
+                    <p class="status" id="loginStatus" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

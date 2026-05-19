@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uwagi | conrasite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Nawigacja główna">
+            <a class="brand" href="index.html" aria-label="conrasite">
+                <span class="brand-mark">C</span>
+                <span>conrasite</span>
+            </a>
+            <div class="nav-links">
+                <a href="cytaty.html">Cytaty</a>
+                <a href="uwagi.html">Uwagi</a>
+                <a href="ranking.html">Ranking</a>
+                <a href="chat.html">Czat</a>
+                <a href="logowanie.html">Logowanie</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="section" id="uwagi">
+            <div class="section-heading">
+                <div>
+                    <h1>Uwagi</h1>
+                    <p></p>
+                </div>
+                <span class="pill" id="remarkCounter">0 uwag</span>
+            </div>
+
+            <div class="quote-layout">
+                <form class="form-panel" id="remarkForm">
+                    <label for="remarkText">Treść uwagi</label>
+                    <textarea id="remarkText" name="remarkText" placeholder="Wpisz uwagę..." required></textarea>
+
+                    <label for="remarkStudent">Podpis</label>
+                    <input id="remarkStudent" name="remarkStudent" maxlength="100" placeholder="np. E. Szepietowski" required>
+
+                    <button class="btn primary" type="submit">Dodaj uwagę</button>
+                    <p class="status" id="remarkStatus" role="status"></p>
+                </form>
+
+                <div class="admin-actions" id="remarkAdminActions" hidden>
+                    <button class="btn btn-danger" id="deleteAllRemarksButton" type="button">Usuń wszystkie uwagi</button>
+                </div>
+
+                <div class="remark-grid" id="remarkList" aria-live="polite"></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
